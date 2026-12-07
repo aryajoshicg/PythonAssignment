@@ -68,4 +68,13 @@ skills = {"Python", "Git", "HTML"}
 print(req_skills - skills)
 
 #que 15
-doubt
+a = {1, 2, 3, 4}
+b = {2, 3, 5}
+c = {3, 4, 6}
+d = a & b
+e = b & c
+f = c & a
+g = d | e | f
+h = d & e & f
+i = g - h
+print(i)
